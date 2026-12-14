@@ -2,7 +2,7 @@
 
 **Uygulama:** Manifest  
 **Geliştirici / yayıncı:** MELEK-GRL  
-**Son güncelleme:** 13 Kasım 2026
+**Son güncelleme:** 14 Aralık 2026
 
 Bu sayfa, Manifest kullanıcılarının hesaplarını ve ilişkili verilerini silmelerini talep etmek için izleyecekleri adımları açıklar.
 
@@ -39,6 +39,7 @@ Hesap silindiğinde aşağıdakiler kalıcı olarak kaldırılır:
 - Olumlamalar ve ilişkili hatırlatmalar
 - Vizyon tahtası (vision board) verileri ve yüklenen görseller
 - Ritüel / Hıdırellez vb. kullanıcıya bağlı içerikler (varsa)
+- Yıldız Haritası verileri: kayıtlı doğum bilgileri, raporlar, sorgu, kullanım hakkı ve “Bildir” kayıtları
 - Cihazdaki ilgili yerel oturum ve tercih verileri (uygulama tarafında temizlenir)
 
 ## Saklanabilecek veriler
@@ -46,10 +47,11 @@ Hesap silindiğinde aşağıdakiler kalıcı olarak kaldırılır:
 - Yasal zorunluluk, güvenlik veya dolandırıcılık önleme için gerekli teknik kayıtlar kısa süre tutulabilir; ihtiyaç kalktığında silinir.
 - Yedek / altyapı sistemlerinde silme işleminin tüm kopyalara yansıması birkaç gün sürebilir.
 - Üçüncü taraf hizmetlerde (ör. reklam / barındırma) saklanan anonim veya toplu teknik veriler, ilgili sağlayıcının politikasına tabidir.
+- Yıldız Haritası için yapay zekâ hizmetine (OpenAI) daha önce gönderilmiş bilgiler, OpenAI’nin kendi saklama sürelerine tabidir (bkz. Gizlilik Politikası 3.4).
 
 ## Hesabı silmeden veri silme
 
-Hesabınızı silmeden de uygulama içinden bazı içerikleri silebilirsiniz (ör. tekil olumlama, manifest, vizyon tahtası öğeleri). Tam hesap ve tüm ilişkili verilerin kaldırılması için yukarıdaki **Hesabı sil** akışını kullanın.
+Hesabınızı silmeden de uygulama içinden bazı içerikleri silebilirsiniz (ör. tekil olumlama, manifest, vizyon tahtası öğeleri, Yıldız Haritası Geçmişi’ndeki raporlar). Tam hesap ve tüm ilişkili verilerin kaldırılması için yukarıdaki **Hesabı sil** akışını kullanın.
 
 ---
 
@@ -73,11 +75,11 @@ with subject `Manifest account deletion` and your registered email or username.
 
 ### Data deleted
 
-Account credentials, optional profile photo, manifests, affirmations/reminders, vision board data/images, related user content, and local session/preferences cleared by the app.
+Account credentials, optional profile photo, manifests, affirmations/reminders, vision board data/images, Star Chart data (saved birth details, reports, request/allowance/report-flag records), related user content, and local session/preferences cleared by the app.
 
 ### Data that may be retained briefly
 
-Security/legal logs and backup propagation for a short period; third-party providers under their own policies.
+Security/legal logs and backup propagation for a short period; third-party providers under their own policies (including data previously sent to OpenAI for Star Chart reports).
 
 ### Partial deletion without closing the account
 
