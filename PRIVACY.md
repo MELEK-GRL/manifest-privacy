@@ -66,6 +66,8 @@ Yıldız Haritası isteğe bağlı bir özelliktir; kullanmazsanız bu maddedeki
 Verileriniz reklam, analitik, barındırma ve yapay zekâ hizmetleri aracılığıyla işlenebilir (ör. Google AdMob, Firebase, barındırma sağlayıcısı, OpenAI). Bu hizmetlerin kendi gizlilik politikaları geçerlidir.  
 Google: [Privacy Policy](https://policies.google.com/privacy) · OpenAI: [Privacy Policy](https://openai.com/policies/privacy-policy)
 
+**iPhone’da takip izni.** iPhone’da ilk ödüllü reklamdan önce Apple’ın takip izni penceresi gösterilebilir. İzin verirseniz reklam ortakları (ör. Google AdMob), size daha uygun reklamlar göstermek ve reklamları ölçmek için cihazınızın reklam kimliğini kullanabilir. İzin vermezseniz uygulama aynı şekilde çalışır; reklamlar yine gösterilir ancak size daha az uygun olabilir. Kararınızı iPhone’unuzda Ayarlar › Gizlilik ve Güvenlik › Takip bölümünden değiştirebilirsiniz.
+
 ### 5. Saklama ve güvenlik
 
 Veriler hizmet için gerekli olduğu sürece saklanabilir (Yıldız Haritası için 3.8. madde). Makul teknik önlemler alınır; internet üzerinden mutlak güvenlik garanti edilmez. Hesap ve cihaz güvenliği de kullanıcının sorumluluğundadır.
@@ -127,6 +129,8 @@ Authentication, app features, optional reminders, time-zone-correct notification
 ### Third parties
 
 Ads/analytics/hosting/AI providers (e.g. AdMob, Firebase, hosting, OpenAI) may process data under their own policies.
+
+**Tracking permission on iPhone.** On iPhone, Apple’s tracking permission prompt may be shown before your first rewarded ad. If you allow it, advertising partners (e.g. Google AdMob) may use your device’s advertising identifier to show you more relevant ads and to measure ads. If you do not allow it, the App works the same way; ads are still shown but may be less relevant to you. You can change your choice on your iPhone in Settings › Privacy & Security › Tracking.
 
 ### Your rights
 
