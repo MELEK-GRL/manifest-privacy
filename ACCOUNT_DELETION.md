@@ -2,7 +2,7 @@
 
 **Uygulama:** Manifest  
 **Geliştirici / yayıncı:** MELEK-GRL  
-**Son güncelleme:** 14 Aralık 2026
+**Son güncelleme:** 17 Aralık 2026
 
 Bu sayfa, Manifest kullanıcılarının hesaplarını ve ilişkili verilerini silmelerini talep etmek için izleyecekleri adımları açıklar.
 
@@ -39,7 +39,7 @@ Hesap silindiğinde aşağıdakiler kalıcı olarak kaldırılır:
 - Olumlamalar ve ilişkili hatırlatmalar
 - Vizyon tahtası (vision board) verileri ve yüklenen görseller
 - Ritüel / Hıdırellez vb. kullanıcıya bağlı içerikler (varsa)
-- Yıldız Haritası verileri: kayıtlı doğum bilgileri, raporlar, sorgu, kullanım hakkı ve “Bildir” kayıtları
+- Yıldız Haritası verileri: kayıtlı doğum bilgileri, raporlar, sorgu ve kullanım hakkı kayıtları
 - Cihazdaki ilgili yerel oturum ve tercih verileri (uygulama tarafında temizlenir)
 
 ## Saklanabilecek veriler
@@ -75,7 +75,7 @@ with subject `Manifest account deletion` and your registered email or username.
 
 ### Data deleted
 
-Account credentials, optional profile photo, manifests, affirmations/reminders, vision board data/images, Star Chart data (saved birth details, reports, request/allowance/report-flag records), related user content, and local session/preferences cleared by the app.
+Account credentials, optional profile photo, manifests, affirmations/reminders, vision board data/images, Star Chart data (saved birth details, reports, request/allowance records), related user content, and local session/preferences cleared by the app.
 
 ### Data that may be retained briefly
 

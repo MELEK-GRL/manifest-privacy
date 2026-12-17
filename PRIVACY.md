@@ -40,7 +40,7 @@ Bu Gizlilik Politikası, Manifest mobil uygulamasını (“Uygulama”) kullanı
 
 Yıldız Haritası isteğe bağlı bir özelliktir; kullanmazsanız bu maddedeki veriler işlenmez.
 
-**3.1. İşlenen veriler.** Formda girdiğiniz doğum tarihi, saati (ya da “bilmiyorum”), şehri, ilçesi (isteğe bağlı) ve ülkesi; yazarken çıkan listeden bir yer seçerseniz o yerin kimlik numarası; rapor dönemi ve dili; “başka biri için” sorgularda isteğe bağlı isim/takma ad; üretilen raporlar; raporla ilgili “Bildir” geri bildiriminiz; kullanım hakkı ve reklam doğrulama kayıtları (reklamın izlendiğine dair Google AdMob’dan gelen işlem bilgisi). Cihazınızın konumu (GPS) **kullanılmaz**; yalnızca sizin yazdığınız yer adı kullanılır.
+**3.1. İşlenen veriler.** Formda girdiğiniz doğum tarihi, saati (ya da “bilmiyorum”), şehri, ilçesi (isteğe bağlı) ve ülkesi; yazarken çıkan listeden bir yer seçerseniz o yerin kimlik numarası; rapor dönemi ve dili; “başka biri için” sorgularda isteğe bağlı isim/takma ad; üretilen raporlar; kullanım hakkı ve reklam doğrulama kayıtları (reklamın izlendiğine dair Google AdMob’dan gelen işlem bilgisi). Cihazınızın konumu (GPS) **kullanılmaz**; yalnızca sizin yazdığınız yer adı kullanılır.
 
 **3.2. Hesaplama sunucumuzda yapılır.** Güneş, Ay, Yükselen burç ve evler, girdiğiniz bilgiler ve yer veritabanı (GeoNames, CC BY 4.0) kullanılarak kendi sunucumuzda hesaplanır. Yer kontrolü ve yazarken çıkan öneriler de sunucumuzda yapılır; bunlar için yapay zekâ hizmetine veri gönderilmez.
 
@@ -60,7 +60,7 @@ Yıldız Haritası isteğe bağlı bir özelliktir; kullanmazsanız bu maddedeki
 - **“Benim bilgilerim”** (kayıtlı doğum bilgileriniz): siz güncelleyene ya da hesabınızı silene kadar.
 - **Raporlar:** siz Geçmiş ekranından silene ya da hesabınızı silene kadar (en fazla 30 rapor saklanır).
 - **Sorgu ve kullanım hakkı kayıtları** (sorguda girilen doğum bilgileri dahil): kullanım haklarının takibi, kötüye kullanımın önlenmesi ve teknik sorun giderme için hesabınız silinene kadar.
-- Hesabınızı sildiğinizde Yıldız Haritası’na ait **tüm** veriler (bilgileriniz, raporlar, sorgu, hak ve bildirim kayıtları) sunucumuzdan silinir. OpenAI tarafındaki kopyalar OpenAI’nin kendi saklama sürelerine tabidir.
+- Hesabınızı sildiğinizde Yıldız Haritası’na ait **tüm** veriler (bilgileriniz, raporlar, sorgu ve hak kayıtları) sunucumuzdan silinir. OpenAI tarafındaki kopyalar OpenAI’nin kendi saklama sürelerine tabidir.
 
 ### 4. Üçüncü taraflar
 
