@@ -1,6 +1,6 @@
 # Manifest — Gizlilik Politikası
 
-**Son güncelleme:** 14 Aralık 2026  
+**Son güncelleme:** 17 Aralık 2026  
 **Uygulama:** Manifest  
 **Geliştirici / yayıncı:** MELEK-GRL
 
@@ -94,7 +94,7 @@ https://github.com/MELEK-GRL/manifest-privacy
 
 ## English — Privacy Policy
 
-**Last updated:** December 14, 2026
+**Last updated:** December 17, 2026
 
 This Privacy Policy explains what personal data the Manifest mobile app (“App”) may process. By using the App you accept this policy. Separate **Terms of Service** also apply.
 
@@ -131,6 +131,10 @@ Ads/analytics/hosting/AI providers (e.g. AdMob, Firebase, hosting, OpenAI) may p
 ### Your rights
 
 You can manage and delete your content in the App, delete Star Chart reports from History, and delete your account. For other requests (including rights under Turkish data protection law No. 6698 and withdrawing consent), use the contact below.
+
+### Children
+
+The App is not directed to children under 13. We do not knowingly collect data from children under 13.
 
 ### Place data
 

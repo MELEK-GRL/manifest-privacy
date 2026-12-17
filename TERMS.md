@@ -1,6 +1,6 @@
 # Manifest — Kullanım Koşulları (Terms of Service)
 
-**Son güncelleme:** 14 Aralık 2026  
+**Son güncelleme:** 17 Aralık 2026  
 **Uygulama:** Manifest  
 **Geliştirici / yayıncı:** MELEK-GRL
 
@@ -158,9 +158,13 @@ https://github.com/MELEK-GRL/manifest-privacy
 
 ## English — Terms of Service
 
-**Last updated:** December 14, 2026
+**Last updated:** December 17, 2026
 
 By registering for or using the Manifest app (“App”), you agree to these Terms. If you do not agree, do not use the App. A separate Privacy Policy also applies.
+
+### Eligibility
+
+The App is not for users under 13. If you are not an adult in your country, you must use the App with the knowledge and permission of your parent or legal guardian.
 
 ### Nature of the service
 
