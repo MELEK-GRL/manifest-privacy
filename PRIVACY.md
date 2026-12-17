@@ -18,6 +18,7 @@ Bu Gizlilik Politikası, Manifest mobil uygulamasını (“Uygulama”) kullanı
 ### 1. Topladığımız veriler
 
 - **Hesap bilgileri:** kullanıcı adı, e-posta ve şifre (şifre güvenli biçimde işlenir; düz metin olarak tutulmaz).
+- **Google ile giriş (isteğe bağlı):** Google hesabınızla giriş yaparsanız Google’dan adınız, e-posta adresiniz ve Google hesap kimliğiniz alınır. Bu bilgiler hesabınızı açmak, sizi tanımak ve uygulamada adınızla selamlamak için kullanılır. Google şifreniz bize iletilmez.
 - **Profil:** isteğe bağlı profil fotoğrafı.
 - **Uygulama içeriği:** olumlamalar, manifest niyetleri, ritüel tercihleri, vision board öğeleri, bildirim ayarları ve sizin oluşturduğunuz diğer içerikler.
 - **Yıldız Haritası bilgileri:** Yıldız Haritası özelliğini kullanırsanız girdiğiniz doğum tarihi, doğum saati (ya da saatin bilinmediği), doğum şehri, isteğe bağlı doğum ilçesi ve doğum ülkesi; başka biri için sorgu yaparsanız isteğe bağlı isim/takma ad; oluşturulan raporlar ve kullanım hakkı kayıtları (ayrıntılar 3. maddede).
@@ -66,6 +67,8 @@ Yıldız Haritası isteğe bağlı bir özelliktir; kullanmazsanız bu maddedeki
 Verileriniz reklam, analitik, barındırma ve yapay zekâ hizmetleri aracılığıyla işlenebilir (ör. Google AdMob, Firebase, barındırma sağlayıcısı, OpenAI). Bu hizmetlerin kendi gizlilik politikaları geçerlidir.  
 Google: [Privacy Policy](https://policies.google.com/privacy) · OpenAI: [Privacy Policy](https://openai.com/policies/privacy-policy)
 
+**Kullanım ölçümü (Firebase).** Uygulamanın nasıl kullanıldığını anlamak ve geliştirmek için açılan ekranlar ve kullanılan özellikler gibi kullanım bilgileri, kullanıcı adınızla birlikte Google’ın Firebase Analytics hizmetine gönderilir. Onay gereken bölgelerde (ör. Avrupa) ölçüm yalnızca izin verirseniz yapılır.
+
 **iPhone’da takip izni.** iPhone’da ilk ödüllü reklamdan önce Apple’ın takip izni penceresi gösterilebilir. İzin verirseniz reklam ortakları (ör. Google AdMob), size daha uygun reklamlar göstermek ve reklamları ölçmek için cihazınızın reklam kimliğini kullanabilir. İzin vermezseniz uygulama aynı şekilde çalışır; reklamlar yine gösterilir ancak size daha az uygun olabilir. Kararınızı iPhone’unuzda Ayarlar › Gizlilik ve Güvenlik › Takip bölümünden değiştirebilirsiniz.
 
 ### 5. Saklama ve güvenlik
@@ -103,6 +106,7 @@ This Privacy Policy explains what personal data the Manifest mobile app (“App�
 ### Data we collect
 
 - Account: username, email, password (stored securely)
+- Sign in with Google (optional): if you sign in with your Google account, we receive your name, email address and Google account ID from Google. They are used to create your account, recognize you and greet you by name in the App. Your Google password is never shared with us.
 - Optional profile photo
 - User-created content (affirmations, manifests, rituals, vision board items, notification settings)
 - Star Chart (optional feature): birth date, birth time (or that it is unknown), birth city, optional district, birth country; an optional name/nickname when you request a chart for someone else; generated reports, usage-allowance and ad-verification records
@@ -129,6 +133,8 @@ Authentication, app features, optional reminders, time-zone-correct notification
 ### Third parties
 
 Ads/analytics/hosting/AI providers (e.g. AdMob, Firebase, hosting, OpenAI) may process data under their own policies.
+
+**Usage measurement (Firebase).** To understand how the App is used and to improve it, usage information such as screens opened and features used is sent to Google’s Firebase Analytics service together with your username. In regions where consent is required (e.g. Europe), measurement takes place only if you allow it.
 
 **Tracking permission on iPhone.** On iPhone, Apple’s tracking permission prompt may be shown before your first rewarded ad. If you allow it, advertising partners (e.g. Google AdMob) may use your device’s advertising identifier to show you more relevant ads and to measure ads. If you do not allow it, the App works the same way; ads are still shown but may be less relevant to you. You can change your choice on your iPhone in Settings › Privacy & Security › Tracking.
 
